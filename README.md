@@ -1,6 +1,6 @@
 # UserStory_CCC Skill 🚀
 
-Agente para transformar requerimientos en **Historias de Usuario** bajo el estándar **CCC (Card, Comprobación, Conversación)**.
+Skill para transformar requerimientos en **Historias de Usuario** bajo el estándar **CCC (Card, Comprobación, Conversación)**.
 
 ## 🎯 Objetivo
 
@@ -11,7 +11,7 @@ Eliminar la ambigüedad en la planificación y fortalecer los SPECS en el marco 
 Puedes añadir esta habilidad a tu entorno de agentes utilizando el gestor de habilidades compatible:
 
 ```bash
-npx skills add JorgeAT227/userstory-ccc-skill # Versión estable 1.0.0
+npx skills add JorgeAT227/UserStory_CCC_skill # Versión estable 1.0.0
 ```
 
 ## 📋 Estándar de Salida
@@ -68,5 +68,4 @@ Aunque esta skill es totalmente autónoma, su ADN está diseñado para trabajar 
 *(Estas piezas adicionales están en fase de refinamiento y pronto se unirán al catálogo).*
 
 ---
-**Desarrollado por**: ATX  
 **Licencia**: MIT

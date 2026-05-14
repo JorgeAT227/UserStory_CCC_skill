@@ -45,4 +45,4 @@ Esta skill utiliza nomenclaturas técnicas para optimizar la comunicación. Aunq
 - **Conversación**: La sección de *Conversación* es el repositorio del conocimiento técnico de la historia.
 
 ---
-**Desarrollado por**: ATX
+**Licencia**: MIT

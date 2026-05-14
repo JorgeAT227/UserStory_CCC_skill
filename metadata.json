@@ -1,12 +1,12 @@
 {
-  "name": "UserStory_CCC",
+  "name": "UserStory_CCC_skill",
   "version": "1.0.0",
   "description": "Expert agent for transforming requirements into User Stories using the strict CCC standard.",
   "author": "ATX",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/JorgeAT227/userstory-ccc-skill.git"
+    "url": "https://github.com/JorgeAT227/UserStory_CCC_skill.git"
   },
   "keywords": [
     "scrum",

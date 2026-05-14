@@ -23,6 +23,9 @@ He completado el refinamiento del repositorio independiente de la skill `UserSto
 *   **Glosario Técnico**: Definición de `RQRN` bajo el estándar de la **Business Rules Community (BRC)**.
 *   **Ecosistema**: Preparación para la integración con **RQ_Classifier** y **Scrum HITL**.
 
+### 5. Soporte Global e Internacionalización
+*   **Bilingüe**: Creación de `README.en.md` con traducción técnica y enlaces de navegación cruzada para soporte de habla inglesa.
+*   **Conventional Commits**: Implementación del estándar de commits para la historia del proyecto.
+
 ## Próximos Pasos sugeridos
-*   Realizar el commit final de estos cambios.
-*   Publicar el repositorio en GitHub (`JorgeAT227/userstory-ccc-skill`).
+*   Publicar el repositorio en GitHub (`JorgeAT227/UserStory_CCC_skill`).

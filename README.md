@@ -1,5 +1,7 @@
 # UserStory_CCC Skill 🚀
 
+[English version](README.en.md)
+
 Skill para transformar requerimientos en **Historias de Usuario** bajo el estándar **CCC (Card, Comprobación, Conversación)**.
 
 ## 🎯 Objetivo

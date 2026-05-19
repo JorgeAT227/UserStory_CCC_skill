@@ -4,7 +4,7 @@ description: "Agent to transform requirements into User Stories using the CCC (C
 license: MIT
 compatibility: "macos, linux, windows"
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: "ATX"
   category: "product-management"
 ---

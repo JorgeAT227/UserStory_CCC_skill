@@ -13,7 +13,7 @@ Eliminar la ambigüedad en la planificación y fortalecer los SPECS en el marco 
 Puedes añadir esta habilidad a tu entorno de agentes utilizando el gestor de habilidades compatible:
 
 ```bash
-npx skills add JorgeAT227/user-story-ccc # Versión estable 1.0.0
+npx skills add JorgeAT227/user-story-ccc # Versión estable 1.1.0
 ```
 
 ## 📋 Estándar de Salida

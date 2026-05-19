@@ -13,7 +13,7 @@ Eliminate ambiguity in planning and strengthen SPECS within the SDD framework. T
 You can add this skill to your agent environment using the compatible skill manager:
 
 ```bash
-npx skills add JorgeAT227/user-story-ccc # Stable version 1.0.0
+npx skills add JorgeAT227/user-story-ccc # Stable version 1.1.0
 ```
 
 ## 📋 Output Standard

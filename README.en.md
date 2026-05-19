@@ -1,8 +1,8 @@
-# UserStory_CCC Skill 🚀
+# user-story-ccc Skill 🚀
 
 [Versión en español](README.md)
 
-Skill to transform requirements into **User Stories** under the **CCC (Card, Confirmation, Conversation)** standard.
+Skill to transform requirements into **User Stories** under the **CCC (Card, Confirmation, Conversation)** standard and the **INVEST** quality criteria.
 
 ## 🎯 Objective
 
@@ -13,7 +13,7 @@ Eliminate ambiguity in planning and strengthen SPECS within the SDD framework. T
 You can add this skill to your agent environment using the compatible skill manager:
 
 ```bash
-npx skills add JorgeAT227/UserStory_CCC_skill # Stable version 1.0.0
+npx skills add JorgeAT227/user-story-ccc # Stable version 1.0.0
 ```
 
 ## 📋 Output Standard
@@ -23,6 +23,16 @@ Every story generated under this skill (based on [Ron Jeffries'](https://ronjeff
 1.  **Card**: User intent (`As a [role], I want [functionality] so that [value]`).
 2.  **Confirmation**: Checklist or test case relevant to the PO that makes the validation explicit for both PO and QA.
 3.  **Conversation**: Record of technical agreements and details (files, logic, models), including findings during implementation. This block integrates the **DoD (Definition of Done)** as the closing standard.
+
+### 🛡️ Quality Standard (INVEST)
+
+Every generated story is validated against the **INVEST** quality criteria from the [Agile Alliance](https://www.agilealliance.org/):
+*   **Independent**: Free from hard dependencies on other stories.
+*   **Negotiable**: Open to discussion and adjustments.
+*   **Valuable**: Delivers clear value to the customer or business.
+*   **Estimable**: Clear enough to allow a viable effort estimation.
+*   **Small**: Designed to be completed within a single sprint.
+*   **Testable**: Verifiable through the Confirmation block.
 
 ## 📖 Abbreviations Legend
 
@@ -34,6 +44,7 @@ In the examples and documentation of this skill, we use a specific nomenclature 
 *   **RQFU**: Functional Requirement (What it should do).
 *   **RQNF**: Non-Functional Requirement (Quality attributes).
 *   **RQRN**: Business Rule (Guideline under business jurisdiction that translates laws or policies into actionable criteria - Ref: [Business Rules Community](https://www.brcommunity.com/)).
+*   **INVEST**: Quality criteria by the [Agile Alliance](https://www.agilealliance.org/) to evaluate User Story effectiveness (Independent, Negotiable, Valuable, Estimable, Small, Testable).
 
 ## 💡 Usage Example
 

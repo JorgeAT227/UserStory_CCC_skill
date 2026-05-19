@@ -1,6 +1,6 @@
 ---
-name: UserStory_CCC
-description: "Expert agent for transforming requirements into User Stories using the strict CCC (Card, Confirmation, Conversation) + DoD standard."
+name: user-story-ccc
+description: "Agent to transform requirements into User Stories using the CCC (Card, Confirmation, Conversation) standard validated against INVEST."
 license: MIT
 compatibility: "macos, linux, windows"
 metadata:
@@ -9,7 +9,7 @@ metadata:
   category: "product-management"
 ---
 
-# Skill: UserStory_CCC
+# Skill: user-story-ccc
 
 Esta habilidad define la estructura para la redacción de historias de usuario, basada en el modelo de Ron Jeffries y los estándares de la Agile Alliance.
 
@@ -27,6 +27,15 @@ Toda historia generada bajo esta skill (basado en el modelo de [Ron Jeffries](ht
 2. **Confirmation (Comprobación)**: Checklist o caso de prueba relevante para el PO que hace explícita la validación del PO y QA.
 3. **Conversación (Conversation)**: Registro de acuerdos y detalles técnicos (archivos, lógica, modelos), incluidos los hallazgos durante la implementación. Este bloque integra el **DoD (Definition of Done)** como estándar de cierre.
 
+### 🛡️ Calidad del Estándar (INVEST)
+Cada historia generada debe ser validada contra los criterios de calidad **INVEST** de la [Agile Alliance](https://www.agilealliance.org/):
+- **Independent (Independiente)**: Auto-contenida, sin dependencias duras hacia otras historias.
+- **Negotiable (Negociable)**: Abierta al diálogo y al ajuste en colaboración con el cliente.
+- **Valuable (Valiosa)**: Entrega valor de negocio claro y directo.
+- **Estimable (Estimable)**: Con claridad suficiente para dimensionar el esfuerzo de desarrollo.
+- **Small (Pequeña)**: Acotada para ser completada en una única iteración.
+- **Testable (Testeable)**: Verificable mediante los criterios definidos en el bloque de Comprobación.
+
 ## 📖 Glosario de Abreviaturas
 
 Esta skill utiliza nomenclaturas técnicas para optimizar la comunicación. Aunque estas son las convenciones por defecto de ATX, el estándar es adaptable y puedes solicitar al agente que utilice tu propia clasificación:
@@ -37,10 +46,12 @@ Esta skill utiliza nomenclaturas técnicas para optimizar la comunicación. Aunq
 *   **RQFU**: Requerimiento Funcional.
 *   **RQNF**: Requerimiento No Funcional.
 *   **RQRN**: Regla de Negocio (Directriz bajo jurisdicción empresarial basada en leyes o políticas - Ref: [Business Rules Community](https://www.brcommunity.com/)).
+*   **INVEST**: Criterios de calidad para evaluar la efectividad de una Historia de Usuario (Independent, Negotiable, Valuable, Estimable, Small, Testable - Ref: [Agile Alliance](https://www.agilealliance.org/)).
 
 ## ✍️ Guía de Redacción Profesional
 
-- **Claridad Técnica**: Utilizar lenguaje preciso y directo, evitando adjetivos subjetivos.
+- **Claridad Técnica**: Utilizar lenguaje preciso y directo, sin adjetivos innecesarios.
+- **Calidad (INVEST)**: Validar cada historia contra los criterios INVEST. Si no los cumple, reformular o dividir la historia.
 - **Comprobación**: La sección de *Comprobación* debe ser clara para que el PO valide el cumplimiento.
 - **Conversación**: La sección de *Conversación* es el repositorio del conocimiento técnico de la historia.
 

@@ -1,8 +1,8 @@
-# UserStory_CCC Skill 🚀
+# user-story-ccc Skill 🚀
 
 [English version](README.en.md)
 
-Skill para transformar requerimientos en **Historias de Usuario** bajo el estándar **CCC (Card, Comprobación, Conversación)**.
+Skill para transformar requerimientos en **Historias de Usuario** bajo el estándar **CCC (Card, Comprobación, Conversación)** y los criterios de calidad **INVEST**.
 
 ## 🎯 Objetivo
 
@@ -13,7 +13,7 @@ Eliminar la ambigüedad en la planificación y fortalecer los SPECS en el marco 
 Puedes añadir esta habilidad a tu entorno de agentes utilizando el gestor de habilidades compatible:
 
 ```bash
-npx skills add JorgeAT227/UserStory_CCC_skill # Versión estable 1.0.0
+npx skills add JorgeAT227/user-story-ccc # Versión estable 1.0.0
 ```
 
 ## 📋 Estándar de Salida
@@ -23,6 +23,16 @@ Toda historia generada bajo esta skill (basado en el modelo de [Ron Jeffries](ht
 1.  **Card (Historia)**: Intención del usuario (`Como [rol], quiero [funcionalidad] para [valor]`).
 2.  **Comprobación (Confirmation)**: Checklist o caso de prueba relevante para el PO que hace explícita la validación del PO y QA.
 3.  **Conversación (Conversation)**: Registro de acuerdos y detalles técnicos (archivos, lógica, modelos), incluidos los hallazgos durante la implementación. Este bloque integra el **DoD (Definition of Done)** como estándar de cierre.
+
+### 🛡️ Calidad del Estándar (INVEST)
+
+Cada historia generada se valida bajo los criterios **INVEST** de la [Agile Alliance](https://www.agilealliance.org/):
+*   **Independent (Independiente)**: Sin dependencias duras hacia otras historias.
+*   **Negotiable (Negociable)**: Abierta a discusión y ajustes.
+*   **Valuable (Valiosa)**: Aporta valor claro al cliente o negocio.
+*   **Estimable (Estimable)**: Permite una estimación viable de esfuerzo.
+*   **Small (Pequeña)**: Diseñada para completarse en un único sprint.
+*   **Testable (Testeable)**: Verificable a través del bloque de Comprobación.
 
 ## 📖 Leyenda de Abreviaturas
 
@@ -34,6 +44,7 @@ En los ejemplos y documentación de esta skill, utilizamos una nomenclatura para
 *   **RQFU**: Requerimiento Funcional (Qué debe hacer).
 *   **RQNF**: Requerimiento No Funcional (Atributos de calidad).
 *   **RQRN**: Regla de Negocio (Directriz bajo jurisdicción empresarial que traduce leyes o políticas en criterios accionables - Ref: [Business Rules Community](https://www.brcommunity.com/)).
+*   **INVEST**: Criterios de calidad de la [Agile Alliance](https://www.agilealliance.org/) para evaluar la efectividad de una Historia de Usuario (Independent, Negotiable, Valuable, Estimable, Small, Testable).
 
 ## 💡 Ejemplo de Uso
 
